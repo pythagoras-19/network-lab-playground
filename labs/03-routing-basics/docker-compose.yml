@@ -1,0 +1,23 @@
+services:
+  router:
+    image: python:3.12-slim
+    command: ["sh", "-c", "sleep infinity"]
+    networks:
+      - lan_a
+      - lan_b
+
+  host-a:
+    image: python:3.12-slim
+    command: ["sh", "-c", "sleep infinity"]
+    networks:
+      - lan_a
+
+  host-b:
+    image: python:3.12-slim
+    command: ["sh", "-c", "sleep infinity"]
+    networks:
+      - lan_b
+
+networks:
+  lan_a: {}
+  lan_b: {}

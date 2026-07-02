@@ -1,0 +1,15 @@
+services:
+  mediamtx:
+    image: python:3.12-slim
+    command: ["sh", "-c", "sleep infinity"]
+    networks:
+      - labnet
+
+  publisher:
+    image: python:3.12-slim
+    command: ["sh", "-c", "sleep infinity"]
+    networks:
+      - labnet
+
+networks:
+  labnet: {}

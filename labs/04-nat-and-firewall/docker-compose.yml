@@ -1,0 +1,23 @@
+services:
+  router:
+    image: python:3.12-slim
+    command: ["sh", "-c", "sleep infinity"]
+    networks:
+      - inside
+      - outside
+
+  inside:
+    image: python:3.12-slim
+    command: ["sh", "-c", "sleep infinity"]
+    networks:
+      - inside
+
+  outside:
+    image: python:3.12-slim
+    command: ["sh", "-c", "sleep infinity"]
+    networks:
+      - outside
+
+networks:
+  inside: {}
+  outside: {}

@@ -1,0 +1,15 @@
+services:
+  sender:
+    image: python:3.12-slim
+    command: ["sh", "-c", "sleep infinity"]
+    networks:
+      - labnet
+
+  receiver:
+    image: python:3.12-slim
+    command: ["sh", "-c", "sleep infinity"]
+    networks:
+      - labnet
+
+networks:
+  labnet: {}

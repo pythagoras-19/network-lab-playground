@@ -1,0 +1,6 @@
+# Minimal by design.
+# Add lab-specific dependencies only when a lab needs them.
+#
+# Optional examples:
+# scapy
+# pytest

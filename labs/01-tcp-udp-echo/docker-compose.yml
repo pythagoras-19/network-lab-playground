@@ -1,0 +1,27 @@
+services:
+  tcp-server:
+    image: python:3.12-slim
+    command: ["sh", "-c", "sleep infinity"]
+    networks:
+      - labnet
+
+  tcp-client:
+    image: python:3.12-slim
+    command: ["sh", "-c", "sleep infinity"]
+    networks:
+      - labnet
+
+  udp-server:
+    image: python:3.12-slim
+    command: ["sh", "-c", "sleep infinity"]
+    networks:
+      - labnet
+
+  udp-client:
+    image: python:3.12-slim
+    command: ["sh", "-c", "sleep infinity"]
+    networks:
+      - labnet
+
+networks:
+  labnet: {}
